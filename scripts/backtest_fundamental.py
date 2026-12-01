@@ -181,6 +181,7 @@ def judge(market: str, res: Dict[str, Dict], cost2: Dict[str, Dict]) -> Dict[str
             "4 비용2배 Sharpe > EW·BH": cost2[f]["sharpe"] > max(cost2["EW"]["sharpe"], bh["sharpe"]),
             "데이터 coverage ≥ 70%": (r.get("coverage_pct") or 0) >= 70,
         }
+        c = {k: bool(v) for k, v in c.items()}
         out[f] = {"checks": c, "pass": all(c.values())}
     return out
 
