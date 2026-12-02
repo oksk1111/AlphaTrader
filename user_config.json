@@ -177,7 +177,8 @@
             "close_stop_pct": -15.0,
             "min_slot_value": 50,
             "liquidate_non_universe": true,
-            "manual_holdings": []
+            "_manual_holdings_comment": "v8.7: 운영자 재량 위성 종목 — 봇이 청산·종가손절하지 않고 슬롯 자금에도 넣지 않는다. SOXL = 2026-12-02 운영자 직접 매수 (3x, 시스템 검증 대상 아님 — 정리 시점은 운영자가 정한다).",
+            "manual_holdings": ["SOXL"]
         }
     },
     "broker": {
